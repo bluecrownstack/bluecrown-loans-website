@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLUECROWN FINANCE LTD</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/logo.jpeg" type="image/jpeg">
+  <link rel="icon" type="image/jpeg" sizes="32x32" href="images/logo.jpeg">
+  <link rel="icon" type="image/jpeg" sizes="16x16" href="images/logo.jpeg">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Optional CSS for hover effect on team cards -->
+  <style>
+    .team-card:hover {
+      transform: translateY(-5px);
+      transition: 0.3s ease-in-out;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+      <img src="images/logo.jpeg" alt="BlueCrown Logo" class="logo me-2">
+      <span class="fw-bold">
+        <span style="color: blue;">BLUE</span><span style="color: white;">CROWN FINANCE LTD</span>
+      </span>
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#team">Our Team</a></li> <!-- Added -->
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero d-flex align-items-center text-white">
+  <div class="container text-center">
+    <h1 class="display-4 fw-bold">Fast & Flexible Loans</h1>
+    <p class="lead">Trusted financial solutions for individuals & businesses</p>
+    <a href="#" class="btn btn-warning btn-lg" data-bs-toggle="modal" data-bs-target="#formModal">Apply Now</a>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-5">
+  <div class="container text-center">
+    <h2 class="mb-4">Our Services</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="images/pic2.png" class="card-img-top">
+          <div class="card-body">
+            <h5>Personal Loans</h5>
+            <p>Quick cash for your everyday needs.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f" class="card-img-top">
+          <div class="card-body">
+            <h5>Business Loans</h5>
+            <p>Grow your business with flexible funding.</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow">
+          <img src="images/pic1.png" class="card-img-top">
+          <div class="card-body">
+            <h5>Emergency Loans</h5>
+            <p>Instant support when you need it most.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="bg-light py-5">
+  <div class="container text-center">
+    <h2>About BLUECROWN</h2>
+    <p class="mt-3">We provide reliable and fast loan services with a customer-first approach.</p>
+  </div>
+</section>
+
+<!-- TEAM / OUR TEAM -->
+<section id="team" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">Meet Our Team</h2>
+    <div class="row justify-content-center g-4">
+
+      <!-- CEO Card -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow text-center p-3 team-card">
+          <img src="images/CEO.JPEG" class="card-img-top rounded-circle mx-auto" alt="CEO" style="width:150px; height:150px; object-fit:cover;">
+          <div class="card-body">
+            <h5 class="card-title">PETER LOICHERUA</h5>
+            <p class="card-text">Chief Executive Officer</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CFO Card -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow text-center p-3 team-card">
+          <img src="images/CFO.jPEG" class="card-img-top rounded-circle mx-auto" alt="CFO" style="width:150px; height:150px; object-fit:cover;">
+          <div class="card-body">
+            <h5 class="card-title">GLORY KATHURE</h5>
+            <p class="card-text">Chief Financial Officer</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- COO Card -->
+      <div class="col-sm-6 col-md-4">
+        <div class="card shadow text-center p-3 team-card">
+          <img src="images/coo.jpg" class="card-img-top rounded-circle mx-auto" alt="COO" style="width:150px; height:150px; object-fit:cover;">
+          <div class="card-body">
+            <h5 class="card-title">Mark Johnson</h5>
+            <p class="card-text">Chief Operations Officer</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-5"> 
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form action="https://formspree.io/f/xdapkrqw" method="POST" class="card p-4 shadow">
+          <input type="hidden" name="_subject" value="New Contact Form Submission">
+          
+          <input type="text" name="name" class="form-control mb-3" placeholder="Name" required>
+          <input type="email" name="email" class="form-control mb-3" placeholder="Email" required>
+          <textarea name="message" class="form-control mb-3" placeholder="Message" required></textarea>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center py-3">
+  <p>© 2026 BLUECROWN FINANCE LTD</p>
+</footer>
+
+<!-- GOOGLE FORM MODAL -->
+<div class="modal fade" id="formModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Loan Application</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body p-0">
+        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLScl7vh_uiwUhrk2rs5V_5luGJ__C2OZUIAwTVheT3V9NjIM-Q/viewform?usp=header" 
+                width="100%" height="600" frameborder="0" marginheight="0" marginwidth="0">
+          Loading…
+        </iframe>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
